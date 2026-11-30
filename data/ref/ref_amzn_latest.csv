@@ -1,0 +1,31 @@
+period_end,period_type,scope,metric,value_musd,source_url,note
+2025-09-30,quarter,AWS,net_sales,33006,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2025-12-31,quarter,AWS,net_sales,35579,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-03-31,quarter,AWS,net_sales,37587,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-06-30,quarter,AWS,net_sales,42232,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,quarter,AWS,net_sales,45984,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,+39.3% y/y
+2025-09-30,quarter,AWS,operating_income,11434,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2025-12-31,quarter,AWS,operating_income,12465,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-03-31,quarter,AWS,operating_income,14161,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-06-30,quarter,AWS,operating_income,16621,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,quarter,AWS,operating_income,17773,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2025-09-30,ttm,AWS,net_sales,121932,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,ttm,AWS,net_sales,161382,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,+32.4% y/y
+2025-09-30,ttm,TOTAL,operating_cash_flow,130691,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,ttm,TOTAL,operating_cash_flow,168300,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2025-09-30,ttm,TOTAL,capex_gross,120131,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,purchases of property and equipment
+2026-09-30,ttm,TOTAL,capex_gross,215192,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,purchases of property and equipment
+2025-09-30,ttm,TOTAL,capex_proceeds_incentives,4228,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,ttm,TOTAL,capex_proceeds_incentives,4535,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2025-09-30,ttm,TOTAL,free_cash_flow_amazon_def,14788,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,OCF minus capex net of proceeds and incentives (Amazon definition)
+2026-09-30,ttm,TOTAL,free_cash_flow_amazon_def,-42357,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,OCF minus capex net of proceeds and incentives (Amazon definition)
+2026-09-30,quarter,TOTAL,capex_gross,77259,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,ttm,TOTAL,proceeds_long_term_debt,130027,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,ttm,TOTAL,repayments_long_term_debt,-4021,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,ttm,TOTAL,proceeds_short_term_debt,22882,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,ttm,TOTAL,repayments_short_term_debt,-22735,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2025-12-31,point,TOTAL,long_term_debt,65648,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2026-09-30,point,TOTAL,long_term_debt,173125,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,
+2025-12-31,point,TOTAL,cash_and_marketable_securities,123029,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,86810 cash + 36219 securities
+2026-09-30,point,TOTAL,cash_and_marketable_securities,114226,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,55783 cash + 58443 securities
+2026-12-31,guidance,TOTAL,capex_cash_2026,220000,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/,approximately; 2027 'meaningfully more' (call) - no figure

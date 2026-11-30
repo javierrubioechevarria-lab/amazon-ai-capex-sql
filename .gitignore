@@ -1,0 +1,25 @@
+# Raw SEC downloads and intermediate files are rebuilt with python/download_sec.py
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Local database
+*.duckdb
+*.duckdb.wal
+
+# DuckDB CLI binary and installer
+duckdb.exe
+*.tar.gz
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Private interview prep notes
+entrevista/

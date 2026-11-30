@@ -1,0 +1,5 @@
+as_of,commitment,y2026,y2027,y2028,y2029,y2030,thereafter,total,source_url,note
+2025-12-31,leases_not_yet_commenced,5808,9103,6420,6571,6738,61733,96373,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm,Note 7 Commitments; leases signed but not started
+2025-12-31,unconditional_purchase_obligations,19906,8934,7195,6658,6602,35477,84772,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm,includes digital media content; energy; property and equipment; software licenses
+2025-12-31,other_commitments,2956,1578,1120,1000,988,11226,18868,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm,asset retirement; rent and tenant improvements; build-to-suit under construction
+2025-12-31,total_commitments_all_rows,51666,46259,36084,32019,32153,241480,439661,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm,includes debt principal and interest and lease liabilities already on the balance sheet

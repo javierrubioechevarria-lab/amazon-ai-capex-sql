@@ -1,0 +1,231 @@
+concept,ticker,tag,priority,statement,note
+revenue,AAPL,RevenueFromContractWithCustomerExcludingAssessedTax,1,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,AAPL,Revenues,2,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,AAPL,SalesRevenueNet,3,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,AMZN,RevenueFromContractWithCustomerExcludingAssessedTax,1,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,AMZN,Revenues,2,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,AMZN,SalesRevenueNet,3,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,GOOGL,RevenueFromContractWithCustomerExcludingAssessedTax,1,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,GOOGL,Revenues,2,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,GOOGL,SalesRevenueNet,3,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,META,RevenueFromContractWithCustomerExcludingAssessedTax,1,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,META,Revenues,2,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,META,SalesRevenueNet,3,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,MSFT,RevenueFromContractWithCustomerExcludingAssessedTax,1,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,MSFT,Revenues,2,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,MSFT,SalesRevenueNet,3,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,NVDA,RevenueFromContractWithCustomerExcludingAssessedTax,1,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,NVDA,Revenues,2,IS,total revenue; tag changed with ASC 606 in 2018
+revenue,NVDA,SalesRevenueNet,3,IS,total revenue; tag changed with ASC 606 in 2018
+operating_income,AAPL,OperatingIncomeLoss,1,IS,
+operating_income,AMZN,OperatingIncomeLoss,1,IS,
+operating_income,GOOGL,OperatingIncomeLoss,1,IS,
+operating_income,META,OperatingIncomeLoss,1,IS,
+operating_income,MSFT,OperatingIncomeLoss,1,IS,
+operating_income,NVDA,OperatingIncomeLoss,1,IS,
+net_income,AAPL,NetIncomeLoss,1,IS,
+net_income,AMZN,NetIncomeLoss,1,IS,
+net_income,GOOGL,NetIncomeLoss,1,IS,
+net_income,META,NetIncomeLoss,1,IS,
+net_income,MSFT,NetIncomeLoss,1,IS,
+net_income,NVDA,NetIncomeLoss,1,IS,
+operating_cash_flow,AAPL,NetCashProvidedByUsedInOperatingActivities,1,CF,
+operating_cash_flow,AAPL,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,2,CF,
+operating_cash_flow,AMZN,NetCashProvidedByUsedInOperatingActivities,1,CF,
+operating_cash_flow,AMZN,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,2,CF,
+operating_cash_flow,GOOGL,NetCashProvidedByUsedInOperatingActivities,1,CF,
+operating_cash_flow,GOOGL,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,2,CF,
+operating_cash_flow,META,NetCashProvidedByUsedInOperatingActivities,1,CF,
+operating_cash_flow,META,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,2,CF,
+operating_cash_flow,MSFT,NetCashProvidedByUsedInOperatingActivities,1,CF,
+operating_cash_flow,MSFT,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,2,CF,
+operating_cash_flow,NVDA,NetCashProvidedByUsedInOperatingActivities,1,CF,
+operating_cash_flow,NVDA,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,2,CF,
+capex,GOOGL,PaymentsToAcquirePropertyPlantAndEquipment,1,CF,purchases of property and equipment (gross)
+capex,META,PaymentsToAcquirePropertyPlantAndEquipment,1,CF,purchases of property and equipment (gross)
+capex,MSFT,PaymentsToAcquirePropertyPlantAndEquipment,1,CF,purchases of property and equipment (gross)
+capex,AAPL,PaymentsToAcquirePropertyPlantAndEquipment,1,CF,Apple used PaymentsToAcquireProductiveAssets until 2013
+capex,AAPL,PaymentsToAcquireProductiveAssets,2,CF,Apple used PaymentsToAcquireProductiveAssets until 2013
+capex,AMZN,PaymentsToAcquireProductiveAssets,1,CF,"gross purchases; the old tag (priority 3, up to 2015) was net of incentives"
+capex,AMZN,PaymentsForProceedsFromProductiveAssets,2,CF,"gross purchases; the old tag (priority 3, up to 2015) was net of incentives"
+capex,AMZN,PaymentsToAcquirePropertyPlantAndEquipment,3,CF,"gross purchases; the old tag (priority 3, up to 2015) was net of incentives"
+capex,NVDA,PaymentsToAcquireProductiveAssets,1,CF,includes intangible assets; priority 2 is a company-specific tag
+capex,NVDA,PurchasesOfPropertyAndEquipmentAndIntangibleAssets,2,CF,includes intangible assets; priority 2 is a company-specific tag
+capex,NVDA,PaymentsToAcquirePropertyPlantAndEquipment,3,CF,includes intangible assets; priority 2 is a company-specific tag
+depreciation_amortization,AAPL,DepreciationDepletionAndAmortization,1,CF,
+depreciation_amortization,AAPL,DepreciationAmortizationAndAccretionNet,2,CF,
+depreciation_amortization,AMZN,DepreciationDepletionAndAmortization,1,CF,depreciation and amortization of property and equipment and other
+depreciation_amortization,AMZN,DepreciationAndAmortization,2,CF,depreciation and amortization of property and equipment and other
+depreciation_amortization,GOOGL,Depreciation,1,CF,property and equipment only (excludes intangibles)
+depreciation_amortization,GOOGL,DepreciationAndImpairmentOnDispositionOfPropertyAndEquipment,2,CF,property and equipment only (excludes intangibles)
+depreciation_amortization,GOOGL,DepreciationandImpairmentonDispositionofPropertyandEquipment,3,CF,property and equipment only (excludes intangibles)
+depreciation_amortization,GOOGL,DepreciationandLossonDispositionofPropertyPlantandEquipment,4,CF,property and equipment only (excludes intangibles)
+depreciation_amortization,META,DepreciationDepletionAndAmortization,1,CF,
+depreciation_amortization,META,DepreciationAndAmortization,2,CF,
+depreciation_amortization,NVDA,DepreciationDepletionAndAmortization,1,CF,
+depreciation_amortization,NVDA,DepreciationAndAmortization,2,CF,
+depreciation_amortization,MSFT,DepreciationAmortizationAndOther,1,CF,includes intangible amortization (Activision from Oct 2023) and other; before 2011 also other noncash items
+depreciation_amortization,MSFT,DepreciationAmortizationAndOtherNoncashItems,2,CF,includes intangible amortization (Activision from Oct 2023) and other; before 2011 also other noncash items
+ppe_net,AAPL,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,1,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,AAPL,PropertyPlantandEquipmentandFinanceLeaseRightofUseAssetafterAccumulatedDepreciationandAmortization,2,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,AAPL,PropertyPlantAndEquipmentNet,3,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,AMZN,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,1,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,AMZN,PropertyPlantandEquipmentandFinanceLeaseRightofUseAssetafterAccumulatedDepreciationandAmortization,2,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,AMZN,PropertyPlantAndEquipmentNet,3,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,GOOGL,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,1,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,GOOGL,PropertyPlantandEquipmentandFinanceLeaseRightofUseAssetafterAccumulatedDepreciationandAmortization,2,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,GOOGL,PropertyPlantAndEquipmentNet,3,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,META,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,1,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,META,PropertyPlantandEquipmentandFinanceLeaseRightofUseAssetafterAccumulatedDepreciationandAmortization,2,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,META,PropertyPlantAndEquipmentNet,3,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,MSFT,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,1,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,MSFT,PropertyPlantandEquipmentandFinanceLeaseRightofUseAssetafterAccumulatedDepreciationandAmortization,2,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,MSFT,PropertyPlantAndEquipmentNet,3,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,NVDA,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,1,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,NVDA,PropertyPlantandEquipmentandFinanceLeaseRightofUseAssetafterAccumulatedDepreciationandAmortization,2,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+ppe_net,NVDA,PropertyPlantAndEquipmentNet,3,BS,"AMZN, GOOGL, META and MSFT include finance-lease right-of-use assets (MSFT FY2025: 44,015 musd of finance-lease PP&E net, leases note)"
+stock_based_comp,AAPL,ShareBasedCompensation,1,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,AAPL,AllocatedShareBasedCompensationExpense,2,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,AMZN,ShareBasedCompensation,1,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,AMZN,AllocatedShareBasedCompensationExpense,2,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,GOOGL,ShareBasedCompensation,1,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,GOOGL,AllocatedShareBasedCompensationExpense,2,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,META,ShareBasedCompensation,1,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,META,AllocatedShareBasedCompensationExpense,2,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,MSFT,ShareBasedCompensation,1,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,MSFT,AllocatedShareBasedCompensationExpense,2,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,NVDA,ShareBasedCompensation,1,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+stock_based_comp,NVDA,AllocatedShareBasedCompensationExpense,2,CF,non-cash expense added back in operating cash flow; MSFT 2010-2017 also reported the allocated tag
+buybacks,AAPL,PaymentsForRepurchaseOfCommonStock,1,CF,
+buybacks,AMZN,PaymentsForRepurchaseOfCommonStock,1,CF,
+buybacks,GOOGL,PaymentsForRepurchaseOfCommonStock,1,CF,
+buybacks,META,PaymentsForRepurchaseOfCommonStock,1,CF,
+buybacks,MSFT,PaymentsForRepurchaseOfCommonStock,1,CF,
+buybacks,NVDA,PaymentsForRepurchaseOfCommonStock,1,CF,
+dividends,AAPL,PaymentsOfDividends,1,CF,
+dividends,AAPL,PaymentsOfDividendsCommonStock,2,CF,
+dividends,AAPL,PaymentsOfDividendsAndDividendEquivalentsOnCommonStockAndRestrictedStockUnits,3,CF,
+dividends,AMZN,PaymentsOfDividends,1,CF,
+dividends,AMZN,PaymentsOfDividendsCommonStock,2,CF,
+dividends,AMZN,PaymentsOfDividendsAndDividendEquivalentsOnCommonStockAndRestrictedStockUnits,3,CF,
+dividends,GOOGL,PaymentsOfDividends,1,CF,
+dividends,GOOGL,PaymentsOfDividendsCommonStock,2,CF,
+dividends,GOOGL,PaymentsOfDividendsAndDividendEquivalentsOnCommonStockAndRestrictedStockUnits,3,CF,
+dividends,META,PaymentsOfDividends,1,CF,
+dividends,META,PaymentsOfDividendsCommonStock,2,CF,
+dividends,META,PaymentsOfDividendsAndDividendEquivalentsOnCommonStockAndRestrictedStockUnits,3,CF,
+dividends,MSFT,PaymentsOfDividends,1,CF,
+dividends,MSFT,PaymentsOfDividendsCommonStock,2,CF,
+dividends,MSFT,PaymentsOfDividendsAndDividendEquivalentsOnCommonStockAndRestrictedStockUnits,3,CF,
+dividends,NVDA,PaymentsOfDividends,1,CF,
+dividends,NVDA,PaymentsOfDividendsCommonStock,2,CF,
+dividends,NVDA,PaymentsOfDividendsAndDividendEquivalentsOnCommonStockAndRestrictedStockUnits,3,CF,
+debt_issued,AAPL,ProceedsFromIssuanceOfLongTermDebt,1,CF,long-term debt only
+debt_issued,META,ProceedsFromIssuanceOfLongTermDebt,1,CF,long-term debt only
+debt_issued,AMZN,ProceedsFromIssuanceOfLongTermDebt,1,CF,long-term debt only; short-term debt flows not included
+debt_issued,AMZN,ProceedsFromRepaymentsOfLongTermDebtAndCapitalSecurities,2,CF,long-term debt only; short-term debt flows not included
+debt_issued,GOOGL,ProceedsFromDebtNetOfIssuanceCosts,1,CF,
+debt_issued,MSFT,ProceedsFromDebtMaturingInMoreThanThreeMonths,1,CF,
+debt_issued,NVDA,ProceedsFromDebtNetOfIssuanceCosts,1,CF,
+debt_issued,NVDA,ProceedsFromIssuanceOfDebt,2,CF,
+debt_issued,NVDA,ProceedsFromConvertibleDebt,3,CF,
+debt_repaid,AAPL,RepaymentsOfLongTermDebt,1,CF,
+debt_repaid,META,RepaymentsOfLongTermDebt,1,CF,
+debt_repaid,AMZN,RepaymentsOfLongTermDebt,1,CF,long-term debt only
+debt_repaid,AMZN,RepaymentsOfDebt,2,CF,long-term debt only
+debt_repaid,GOOGL,RepaymentsOfDebtAndCapitalLeaseObligations,1,CF,from 2017 includes finance lease principal
+debt_repaid,GOOGL,RepaymentsOfDebt,2,CF,from 2017 includes finance lease principal
+debt_repaid,MSFT,RepaymentsOfDebtMaturingInMoreThanThreeMonths,1,CF,
+debt_repaid,NVDA,RepaymentsOfDebt,1,CF,
+debt_repaid,NVDA,RepaymentsOfConvertibleDebt,2,CF,
+finance_lease_principal,AMZN,FinanceLeasePrincipalPayments,1,CF,
+finance_lease_principal,AMZN,RepaymentsOfLongTermCapitalLeaseObligations,2,CF,
+finance_lease_principal,META,FinanceLeasePrincipalPayments,1,CF,
+finance_lease_principal,META,RepaymentsOfCapitalLeaseAndOtherFinancingObligations,2,CF,
+finance_lease_principal,META,RepaymentsOfLongTermCapitalLeaseObligations,3,CF,
+finance_lease_principal,NVDA,FinanceLeasePrincipalPayments,1,CF,
+finance_lease_principal,NVDA,RepaymentsOfLongTermCapitalLeaseObligations,2,CF,
+cash,AAPL,CashAndCashEquivalentsAtCarryingValue,1,BS,
+cash,AMZN,CashAndCashEquivalentsAtCarryingValue,1,BS,
+cash,GOOGL,CashAndCashEquivalentsAtCarryingValue,1,BS,
+cash,META,CashAndCashEquivalentsAtCarryingValue,1,BS,
+cash,MSFT,CashAndCashEquivalentsAtCarryingValue,1,BS,
+cash,NVDA,CashAndCashEquivalentsAtCarryingValue,1,BS,
+short_term_investments,AAPL,MarketableSecuritiesCurrent,1,BS,
+short_term_investments,AAPL,ShortTermInvestments,2,BS,
+short_term_investments,AAPL,AvailableForSaleSecuritiesDebtSecuritiesCurrent,3,BS,
+short_term_investments,AAPL,AvailableForSaleSecuritiesCurrent,4,BS,
+short_term_investments,AMZN,MarketableSecuritiesCurrent,1,BS,
+short_term_investments,AMZN,ShortTermInvestments,2,BS,
+short_term_investments,AMZN,AvailableForSaleSecuritiesDebtSecuritiesCurrent,3,BS,
+short_term_investments,AMZN,AvailableForSaleSecuritiesCurrent,4,BS,
+short_term_investments,GOOGL,MarketableSecuritiesCurrent,1,BS,
+short_term_investments,GOOGL,ShortTermInvestments,2,BS,
+short_term_investments,GOOGL,AvailableForSaleSecuritiesDebtSecuritiesCurrent,3,BS,
+short_term_investments,GOOGL,AvailableForSaleSecuritiesCurrent,4,BS,
+short_term_investments,META,MarketableSecuritiesCurrent,1,BS,
+short_term_investments,META,ShortTermInvestments,2,BS,
+short_term_investments,META,AvailableForSaleSecuritiesDebtSecuritiesCurrent,3,BS,
+short_term_investments,META,AvailableForSaleSecuritiesCurrent,4,BS,
+short_term_investments,MSFT,MarketableSecuritiesCurrent,1,BS,
+short_term_investments,MSFT,ShortTermInvestments,2,BS,
+short_term_investments,MSFT,AvailableForSaleSecuritiesDebtSecuritiesCurrent,3,BS,
+short_term_investments,MSFT,AvailableForSaleSecuritiesCurrent,4,BS,
+short_term_investments,NVDA,MarketableSecuritiesCurrent,1,BS,
+short_term_investments,NVDA,ShortTermInvestments,2,BS,
+short_term_investments,NVDA,AvailableForSaleSecuritiesDebtSecuritiesCurrent,3,BS,
+short_term_investments,NVDA,AvailableForSaleSecuritiesCurrent,4,BS,
+debt_noncurrent,AAPL,LongTermDebtNoncurrent,1,BS,
+debt_noncurrent,AAPL,LongTermDebtAndCapitalLeaseObligations,2,BS,
+debt_noncurrent,AAPL,ConvertibleNotesPayable,3,BS,
+debt_noncurrent,AMZN,LongTermDebtNoncurrent,1,BS,
+debt_noncurrent,AMZN,LongTermDebtAndCapitalLeaseObligations,2,BS,
+debt_noncurrent,AMZN,ConvertibleNotesPayable,3,BS,
+debt_noncurrent,GOOGL,LongTermDebtNoncurrent,1,BS,
+debt_noncurrent,GOOGL,LongTermDebtAndCapitalLeaseObligations,2,BS,
+debt_noncurrent,GOOGL,ConvertibleNotesPayable,3,BS,
+debt_noncurrent,META,LongTermDebtNoncurrent,1,BS,
+debt_noncurrent,META,LongTermDebtAndCapitalLeaseObligations,2,BS,
+debt_noncurrent,META,ConvertibleNotesPayable,3,BS,
+debt_noncurrent,MSFT,LongTermDebtNoncurrent,1,BS,
+debt_noncurrent,MSFT,LongTermDebtAndCapitalLeaseObligations,2,BS,
+debt_noncurrent,MSFT,ConvertibleNotesPayable,3,BS,
+debt_noncurrent,NVDA,LongTermDebtNoncurrent,1,BS,
+debt_noncurrent,NVDA,LongTermDebtAndCapitalLeaseObligations,2,BS,
+debt_noncurrent,NVDA,ConvertibleNotesPayable,3,BS,
+debt_current,AAPL,LongTermDebtCurrent,1,BS,
+debt_current,AAPL,DebtCurrent,2,BS,
+debt_current,AAPL,ConvertibleDebtCurrent,3,BS,
+debt_current,AMZN,LongTermDebtCurrent,1,BS,
+debt_current,AMZN,DebtCurrent,2,BS,
+debt_current,AMZN,ConvertibleDebtCurrent,3,BS,
+debt_current,GOOGL,LongTermDebtCurrent,1,BS,
+debt_current,GOOGL,DebtCurrent,2,BS,
+debt_current,GOOGL,ConvertibleDebtCurrent,3,BS,
+debt_current,META,LongTermDebtCurrent,1,BS,
+debt_current,META,DebtCurrent,2,BS,
+debt_current,META,ConvertibleDebtCurrent,3,BS,
+debt_current,MSFT,LongTermDebtCurrent,1,BS,
+debt_current,MSFT,DebtCurrent,2,BS,
+debt_current,MSFT,ConvertibleDebtCurrent,3,BS,
+debt_current,NVDA,LongTermDebtCurrent,1,BS,
+debt_current,NVDA,DebtCurrent,2,BS,
+debt_current,NVDA,ConvertibleDebtCurrent,3,BS,
+commercial_paper,AAPL,CommercialPaper,1,BS,
+commercial_paper,AMZN,CommercialPaper,1,BS,
+commercial_paper,GOOGL,CommercialPaper,1,BS,
+commercial_paper,META,CommercialPaper,1,BS,
+commercial_paper,MSFT,CommercialPaper,1,BS,
+commercial_paper,NVDA,CommercialPaper,1,BS,
+accounts_receivable,AAPL,AccountsReceivableNetCurrent,1,BS,
+accounts_receivable,AMZN,AccountsReceivableNetCurrent,1,BS,
+accounts_receivable,GOOGL,AccountsReceivableNetCurrent,1,BS,
+accounts_receivable,META,AccountsReceivableNetCurrent,1,BS,
+accounts_receivable,MSFT,AccountsReceivableNetCurrent,1,BS,
+accounts_receivable,NVDA,AccountsReceivableNetCurrent,1,BS,
+inventory,AAPL,InventoryNet,1,BS,
+inventory,AMZN,InventoryNet,1,BS,
+inventory,GOOGL,InventoryNet,1,BS,
+inventory,META,InventoryNet,1,BS,
+inventory,MSFT,InventoryNet,1,BS,
+inventory,NVDA,InventoryNet,1,BS,

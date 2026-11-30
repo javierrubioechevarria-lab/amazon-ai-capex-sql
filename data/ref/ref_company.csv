@@ -1,0 +1,8 @@
+cik,ticker,name,fiscal_year_end_month,role,verified
+1018724,AMZN,Amazon.com Inc,12,spender,no
+789019,MSFT,Microsoft Corp,6,spender,no
+1652044,GOOGL,Alphabet Inc,12,spender,no
+1288776,GOOGL,Google Inc (predecessor of Alphabet until Oct 2015),12,spender,no
+1326801,META,Meta Platforms Inc,12,spender,no
+1045810,NVDA,NVIDIA Corp,1,supplier,no
+320193,AAPL,Apple Inc,9,control,no

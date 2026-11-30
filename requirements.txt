@@ -1,0 +1,7 @@
+# duckdb 2.x is blocked by Windows Smart App Control on this machine; 1.5.x works
+duckdb>=1.5,<2
+polars
+pyarrow
+matplotlib
+yfinance
+requests
