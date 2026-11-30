@@ -26,6 +26,10 @@ A consulting-style case built in SQL (DuckDB) on SEC filings:
 | 7 | Little of 2027 spending is contractually locked in | Off-balance-sheet commitments falling due in 2027 total USD 19.6 bn, against USD 215 bn of capex over the last 12 months | 10-K 2025, Note 7 |
 | 8 | AWS can absorb the wall; Amazon as a whole, not yet | Depreciation rises by 49–51 % of operating income in two years at the current pace (+25 %). To absorb it AWS needs 18–24 % annual growth and grows 32 % (8–14 pts of headroom); Amazon total needs 15–21 % and grew 12.4 % in 2025 | Q13-C, Q13-E |
 
+![Cash coverage: capex as a share of operating cash flow, 2019-2026](outputs/charts/en/01_cash_coverage.png)
+
+![Revenue growth needed to absorb the depreciation wall, AWS vs Amazon total](outputs/charts/en/06_growth_needed.png)
+
 **Recommendation (this analysis's proposal):** keep investing, with a phased brake agreed in advance. Four signals would trigger it:
 1. Backlog converting into revenue.
 2. Return on new capacity.

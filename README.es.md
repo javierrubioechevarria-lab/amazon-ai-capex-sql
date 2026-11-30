@@ -26,6 +26,10 @@ Caso estilo consultoría construido en SQL (DuckDB) con los informes de la SEC:
 | 7 | Poco del gasto de 2027 está atado por contrato | Los compromisos fuera de balance que vencen en 2027 suman 19.600 M$, frente a 215.000 M$ de capex en los últimos 12 meses | 10-K 2025, nota 7 |
 | 8 | AWS puede absorber el muro; Amazon en conjunto, todavía no | Al ritmo actual (+25 %), la amortización sube en dos años un 49-51 % del beneficio operativo. Para absorberlo AWS necesita crecer un 18-24 % al año y crece un 32 % (8-14 puntos de margen); Amazon total necesita un 15-21 % y creció un 12,4 % en 2025 | Q13-C, Q13-E |
 
+![Cobertura de caja: capex sobre flujo de caja operativo, 2019-2026](outputs/charts/es/01_cash_coverage.png)
+
+![Crecimiento de ventas necesario para absorber el muro de amortización, AWS frente a Amazon total](outputs/charts/es/06_growth_needed.png)
+
 **Recomendación (propuesta de este análisis):** seguir invirtiendo, con un freno por fases pactado de antemano. Lo activarían cuatro señales:
 1. Conversión de la cartera en ventas.
 2. Retorno de la capacidad nueva.
