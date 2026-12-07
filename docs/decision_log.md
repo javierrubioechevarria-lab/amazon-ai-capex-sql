@@ -44,6 +44,8 @@ Write each decision when you make it, not at the end. This is your cheat sheet f
 | 2026-11-30 | Capex scenario | Present a +25 % to +50 % range, no central case | Call +50 % the central 2027 case | "Meaningfully more" in 2027 has no figure; picking +50 % would be an inference shown as data |
 | 2026-11-30 | Definitions | Cash coverage in the pipeline uses gross capex (purchases of P&E); Amazon's FCF uses capex net of proceeds and incentives. Both shown, labeled | Mix them | Otherwise -42.4 bn (Amazon) and the pipeline's figure never match |
 | 2026-11-30 | Code language | Code comments in English in `sql/` and `python/`; the original Spanish comments kept in `es/` | Spanish only, or bilingual comments in one file | The repo is for international readers; the Spanish copy is for study. Code is identical (checked by stripping comments); only `sql/08` changes one label, " años" to " years" |
+| 2026-12-07 | Reference tables | Remove `ref_earnings_dates.csv` and `ref_lease_commitments.csv` and their two load lines | Keep them empty | Both were templates from the first plan. No query ever read them: earnings dates come from the filing date (Q12) and Amazon commitments from `ref_amzn_commitments.csv` (Q13-H). Empty inputs suggest unfinished work |
+| 2026-12-07 | Data labels | Two Spanish labels in Q13 output ("AWS atribuido" and a note) changed to English; `charts.py` updated to match | Leave them | The CSV tables are public in the repo; labels must match the code language. Needs one new run of `run_all.py` before `charts.py` |
 | | | | | |
 
 ## Kill criteria (write them BEFORE looking at the data)

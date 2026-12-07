@@ -167,7 +167,7 @@ SELECT
     a.pace_case,
     p.multiplier,
     a.life_case,
-    'Amazon total (modelo); AWS atribuido por peso en altas' AS scope,
+    'Amazon total (model); AWS attributed by share of additions' AS scope,
     4 * p.multiplier * r.capex_q                                   AS capex_next_year,
     lt.ocf_ttm - 4 * p.multiplier * r.capex_q                      AS fcf_next_year,          -- constant operating cash flow
     4 * (1 - p.multiplier) * r.capex_q                             AS cash_freed_vs_flat,     -- cash freed per year
@@ -256,7 +256,7 @@ scoped AS (                                                       -- one row per
            CAST(NULL AS DOUBLE) AS growth_actual_ttm_q3_2026
     FROM wall AS w CROSS JOIN base AS b
     UNION ALL
-    SELECT w.pace_case, w.life_case, 'AWS atribuido',
+    SELECT w.pace_case, w.life_case, 'AWS attributed',
            w.dep_increase_aws, b.aws_ebitda_margin,
            b.aws_sales, b.aws_growth_actual, t.aws_growth_ttm_q3_2026
     FROM wall AS w CROSS JOIN base AS b CROSS JOIN aws_ttm AS t

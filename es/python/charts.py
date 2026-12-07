@@ -361,10 +361,10 @@ def c6_growth_needed(tb, t, out):
     if "growth_actual_ttm_q3_2026" not in g:          # tabla antigua (antes de la ejecución con el 3T)
         print("skip c6: run run_all.py first"); return
     paces = [p for p in ["flat", "up_25pct", "up_50pct"] if "pace_case" in g and p in set(g.pace_case)] or [None]
-    aws = g[g.scope == "AWS atribuido"]
+    aws = g[g.scope == "AWS attributed"]
     ttm = aws.growth_actual_ttm_q3_2026.dropna()
     ttm = float(ttm.iloc[0]) if len(ttm) else None
-    rows = [(sc, p) for sc in ("Amazon total", "AWS atribuido") for p in paces]
+    rows = [(sc, p) for sc in ("Amazon total", "AWS attributed") for p in paces]
     lo_aws, hi_aws = aws.growth_needed_per_year.min(), aws.growth_needed_per_year.max()
     ttl = t["c6_t"].format(ttm=pc(ttm, 0) if ttm else "?", lo=pc(lo_aws, 0), hi=pc(hi_aws, 0))
     fig, (ax,) = new_fig(ttl, t["c6_s"], height=5.6)
@@ -381,7 +381,7 @@ def c6_growth_needed(tb, t, out):
         name = t["c6_rows"][0 if sc == "Amazon total" else 1]
         labels.append(f"{name} · {t['c6_pace'][p]}" if p else name)
     ys_total = [n - 1 - k for k, (sc, _) in enumerate(rows) if sc == "Amazon total"]
-    ys_aws = [n - 1 - k for k, (sc, _) in enumerate(rows) if sc == "AWS atribuido"]
+    ys_aws = [n - 1 - k for k, (sc, _) in enumerate(rows) if sc == "AWS attributed"]
     act_t = g[g.scope == "Amazon total"].growth_actual_2025.iloc[0]
     act_a = aws.growth_actual_2025.iloc[0]
     for ys, act, lab, col in ((ys_total, act_t, t["c6_act"], BLUE), (ys_aws, act_a, t["c6_act"], BLUE)):

@@ -11,7 +11,7 @@ A consulting-style case built in SQL (DuckDB) on SEC filings:
 - **Peers:** Microsoft, Alphabet and Meta.
 - **References:** NVIDIA, as the supplier, and Apple, as the control.
 
-> Status: analysis complete, last run 30-11-2026 with Q3 2026 data. Every figure, with its source and status, is in [`docs/figures_register.md`](docs/figures_register.md).
+> Status: analysis complete, last run 30-11-2026 with Q3 2026 data. Every figure, with its source and status, is in [`docs/figures_register.md`](docs/figures_register.md); how it is built, in [`docs/methodology.md`](docs/methodology.md); every table and column, in [`docs/data_dictionary.md`](docs/data_dictionary.md).
 
 ## Key findings
 

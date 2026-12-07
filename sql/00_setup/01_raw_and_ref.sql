@@ -5,7 +5,7 @@
 --           data/ref/*.csv (hand-built, one source per row)
 -- Output  : views raw_sub, raw_num, raw_tag, raw_pre, raw_prices and tables ref_*
 -- Note    : raw_* keep every column as text, exactly as the SEC publishes it.
---           Types, filters and cleaning start in Q03 (your code).
+--           Types, filters and cleaning start in Q03.
 
 CREATE OR REPLACE VIEW raw_sub AS
 SELECT *, regexp_extract(filename, '(\d{4}q\d)', 1) AS source_quarter
@@ -29,8 +29,6 @@ SELECT * FROM read_csv('data/processed/prices.csv', header = true);
 CREATE OR REPLACE TABLE ref_company           AS SELECT * FROM read_csv('data/ref/ref_company.csv', header = true);
 CREATE OR REPLACE TABLE ref_useful_life       AS SELECT * FROM read_csv('data/ref/ref_useful_life.csv', header = true);
 CREATE OR REPLACE TABLE ref_tag_map           AS SELECT * FROM read_csv('data/ref/ref_tag_map.csv', header = true, all_varchar = true);
-CREATE OR REPLACE TABLE ref_lease_commitments AS SELECT * FROM read_csv('data/ref/ref_lease_commitments.csv', header = true, all_varchar = true);
-CREATE OR REPLACE TABLE ref_earnings_dates    AS SELECT * FROM read_csv('data/ref/ref_earnings_dates.csv', header = true, all_varchar = true);
 CREATE OR REPLACE TABLE ref_amzn_segments     AS SELECT * FROM read_csv('data/ref/ref_amzn_segments.csv', header = true);  -- Amazon 10-K segment note (by hand, with link)
 CREATE OR REPLACE TABLE ref_amzn_latest       AS SELECT * FROM read_csv('data/ref/ref_amzn_latest.csv', header = true);       -- Q3 2026 by hand (earnings release): the SEC zip does not include it yet
 CREATE OR REPLACE TABLE ref_amzn_commitments  AS SELECT * FROM read_csv('data/ref/ref_amzn_commitments.csv', header = true);  -- signed commitments, Note 7 of the 2025 10-K
