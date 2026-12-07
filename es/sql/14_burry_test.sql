@@ -13,7 +13,7 @@
 --      tendrían en los próximos 12 trimestres y qué parte de su beneficio operativo sería?"
 --   Además se lista lo que cada empresa DECLARÓ que movieron sus propios cambios de vida útil.
 --
--- CÓMO LEERLO (importante para la entrevista)
+-- CÓMO LEERLO
 --   El modelo aplica la vida útil a TODO el capex, incluidos terrenos y edificios, que en realidad
 --   duran 25-40 años. Por eso es una COTA SUPERIOR: el efecto real, limitado a servidores y redes,
 --   sería menor. Por eso el resultado se da como RANGO según qué parte del capex son servidores:

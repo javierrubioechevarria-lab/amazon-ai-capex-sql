@@ -13,7 +13,7 @@
 --      would they have in the next 12 quarters and what share of their operating income would it be?"
 --   It also lists what each company DECLARED its own useful-life changes moved.
 --
--- HOW TO READ IT (important for the interview)
+-- HOW TO READ IT
 --   The model applies the useful life to ALL capex, including land and buildings, which actually
 --   last 25-40 years. That makes it an UPPER BOUND: the real effect, limited to servers and network equipment,
 --   would be smaller. So the result is given as a RANGE depending on how much of capex is servers:

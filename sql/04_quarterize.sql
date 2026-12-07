@@ -8,7 +8,7 @@
 --   publishes "trailing twelve months" figures. Here we get a figure for ONE quarter for each
 --   company, concept and period end date.
 --
--- THE KEY IDEA (interview question)
+-- THE KEY IDEA
 --   A figure with qtrs = k ending on date d covers the k quarters that end on d.
 --   If you subtract the k-1 quarter figure ending on d - 3 months, both
 --   start on the same day, so the difference is exactly the quarter ending on d:

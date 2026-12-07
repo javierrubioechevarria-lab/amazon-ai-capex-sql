@@ -1,10 +1,10 @@
 # Decision log
 
-Write each decision when you make it, not at the end. This is your cheat sheet for interviews.
+Every methodological decision, in the order it was taken: what was chosen, the alternative that was discarded, and why.
 
 | Date | Step | Decision | Alternative discarded | Why |
 | --- | --- | --- | --- | --- |
-| 2026-11-29 | Q01 | Keep only 10-K, 10-Q and their amendments (/A); drop 8-K and 11-K | Keep every filing in the data set | 11-K filings are the employee savings plan's accounts, not the company's; 8-K recasts restate history for segment changes, while the consolidated totals we use come from the 10-K/10-Q [Probable, to check in Q03] |
+| 2026-11-29 | Q01 | Keep only 10-K, 10-Q and their amendments (/A); drop 8-K and 11-K | Keep every filing in the data set | 11-K filings are the employee savings plan's accounts, not the company's; 8-K recasts restate history for segment changes, while the consolidated totals we use come from the 10-K/10-Q |
 | 2026-11-29 | Q01 | Add Google Inc (CIK 1288776) as GOOGL before Oct 2015 | Start Alphabet's series in 2015q4 | Alphabet only got its own CIK in the Oct 2015 reorganization; without Google Inc, GOOGL would miss 2015 Q1-Q3 |
 | 2026-11-29 | Q01 | Data runs to the June 2026 quarter (NVDA: July 2026) | Wait for the 2026q4 SEC file | The SEC publishes the Oct-Dec filings (Q3 2026 results) in early January; README states "data through Q2 2026" |
 | 2026-11-29 | Q01 | When Google Inc and Alphabet both filed for the same period (10-Q Sep 2015, both filed 2015-10-29), keep Alphabet's | Keep both / keep the first one | Same report filed twice during the reorganization; the successor is the entity whose series continues |
@@ -46,15 +46,3 @@ Write each decision when you make it, not at the end. This is your cheat sheet f
 | 2026-11-30 | Code language | Code comments in English in `sql/` and `python/`; the original Spanish comments kept in `es/` | Spanish only, or bilingual comments in one file | The repo is for international readers; the Spanish copy is for study. Code is identical (checked by stripping comments); only `sql/08` changes one label, " años" to " years" |
 | 2026-12-07 | Reference tables | Remove `ref_earnings_dates.csv` and `ref_lease_commitments.csv` and their two load lines | Keep them empty | Both were templates from the first plan. No query ever read them: earnings dates come from the filing date (Q12) and Amazon commitments from `ref_amzn_commitments.csv` (Q13-H). Empty inputs suggest unfinished work |
 | 2026-12-07 | Data labels | Two Spanish labels in Q13 output ("AWS atribuido" and a note) changed to English; `charts.py` updated to match | Leave them | The CSV tables are public in the repo; labels must match the code language. Needs one new run of `run_all.py` before `charts.py` |
-| | | | | |
-
-## Kill criteria (write them BEFORE looking at the data)
-
-| Hypothesis | What would kill it | Threshold |
-| --- | --- | --- |
-| H1 Cash | | |
-| H2 Depreciation | | |
-| H3 Financing | | |
-| H4 Return | | |
-| H5 NVIDIA mirror | | |
-| H6 Market | | |

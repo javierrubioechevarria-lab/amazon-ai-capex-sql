@@ -19,7 +19,7 @@
 --   3 años de flujos: hay capex ANUAL desde 2007. Donde no hay trimestre, se usa anual / 4 (supuesto
 --   declarado). Con historia desde 2007 y calibración desde 2021, retraso + vida <= 56 trimestres.
 --
--- IDENTIFICABILIDAD (pregunta de entrevista: "¿cómo de fiable es tu vida implícita?")
+-- IDENTIFICABILIDAD ("¿cómo de fiable es la vida implícita?")
 --   Si muchas combinaciones distintas dan casi el mismo error, los datos no permiten distinguir
 --   entre ellas. mart_implied_life guarda cuántas combinaciones quedan a menos de 1 punto del mejor
 --   error y el rango de vidas útiles que cubren. Rango estrecho = parámetro bien identificado.

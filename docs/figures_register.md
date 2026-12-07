@@ -1,6 +1,6 @@
 # Figures register / Registro de cifras
 
-Every number that appears in the slides, README, LinkedIn post or interview notes must have a row here.
+Every number that appears in the slides or the README has a row here, with its source and how it was checked.
 Status:
 - **SEC-calc**: computed by a query from SEC data. It is reproducible, but has not been checked by hand against the 10-K.
 - **10-K**: copied from a 10-K, with the link in the ref table. Still to be checked by hand.

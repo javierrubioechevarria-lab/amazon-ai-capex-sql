@@ -8,7 +8,7 @@
 --   cifras de "últimos 12 meses". Aquí se obtiene una cifra de UN trimestre para cada
 --   empresa, concepto y fecha de cierre.
 --
--- LA IDEA CLAVE (pregunta de entrevista)
+-- LA IDEA CLAVE
 --   Una cifra con qtrs = k que termina en la fecha d cubre los k trimestres que acaban en d.
 --   Si a esa cifra le restas la de k-1 trimestres que termina en d - 3 meses, las dos
 --   empiezan el mismo día, así que la resta es exactamente el trimestre que acaba en d:

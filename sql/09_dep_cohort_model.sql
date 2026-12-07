@@ -19,7 +19,7 @@
 --   3 years of flows: there is ANNUAL capex from 2007. Where there is no quarter, annual / 4 is used (declared
 --   assumption). With history from 2007 and calibration from 2021, lag + life <= 56 quarters.
 --
--- IDENTIFIABILITY (interview question: "how reliable is your implied life?")
+-- IDENTIFIABILITY ("how reliable is the implied life?")
 --   If many different combinations give almost the same error, the data cannot tell
 --   them apart. mart_implied_life stores how many combinations are within 1 point of the best
 --   error and the range of useful lives they cover. Narrow range = well-identified parameter.
