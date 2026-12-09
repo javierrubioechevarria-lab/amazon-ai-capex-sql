@@ -11,7 +11,7 @@ Caso estilo consultoría construido en SQL (DuckDB) con los informes de la SEC:
 - **Comparación:** Microsoft, Alphabet y Meta.
 - **Referencias:** NVIDIA, como proveedor, y Apple, como control.
 
-> Estado: análisis cerrado; última ejecución el 30-11-2026 con datos del 3T 2026. Cada cifra, con su fuente y estado, está en [`docs/figures_register.md`](docs/figures_register.md); cómo está construido, en [`docs/methodology.es.md`](docs/methodology.es.md); cada tabla y columna, en [`docs/data_dictionary.es.md`](docs/data_dictionary.es.md).
+> Estado: análisis cerrado; última ejecución el 09-12-2026 con datos del 3T 2026. Cada cifra, con su fuente y estado, está en [`docs/figures_register.md`](docs/figures_register.md); cómo está construido, en [`docs/methodology.es.md`](docs/methodology.es.md); cada tabla y columna, en [`docs/data_dictionary.es.md`](docs/data_dictionary.es.md).
 
 ## Hallazgos
 
