@@ -24,7 +24,7 @@ Caso estilo consultoría construido en SQL (DuckDB) con los informes de la SEC:
 | 5 | El retorno por dólar aún no mejora | Ventas nuevas de AWS por dólar invertido el año anterior: 1,02 (2021) → 0,40 (2025) → 0,41 (12 meses a 3T 2026) | Nota de segmentos del 10-K, Q13 |
 | 6 | La cifra de Burry exige que casi todo el capex sean servidores | Vidas de 4 años en vez de 6 restan a las cuatro un 4-5 % del beneficio operativo de 3 años con un peso de servidores realista, y un 12,6 % solo si todo el capex fueran servidores. La cifra de Burry, según la prensa, es de 176.000 M$ e incluye también a Oracle | Q14 |
 | 7 | Poco del gasto de 2027 está atado por contrato | Los compromisos fuera de balance que vencen en 2027 suman 19.600 M$, frente a 215.000 M$ de capex en los últimos 12 meses | 10-K 2025, nota 7 |
-| 8 | AWS puede absorber el muro; Amazon en conjunto, todavía no | Al ritmo actual (+25 %), la amortización sube en dos años un 49-51 % del beneficio operativo. Para absorberlo AWS necesita crecer un 18-24 % al año y crece un 32 % (8-14 puntos de margen); Amazon total necesita un 15-21 % y creció un 12,4 % en 2025 | Q13-C, Q13-E |
+| 8 | AWS puede absorber el muro; Amazon en conjunto se queda algo corto | Al ritmo actual (+25 %), la amortización sube en dos años un 49-51 % del beneficio operativo. Para absorberlo AWS necesita crecer un 18-24 % al año y crece un 32 % (8-14 puntos de margen); Amazon en conjunto crece un 15,4 % en los mismos 12 meses y necesita un 15-16 % invirtiendo igual y un 17-18 % al ritmo actual (le faltan 2-3 puntos) | Q13-C, Q13-E |
 
 ![Cobertura de caja: capex sobre flujo de caja operativo, 2019-2026](outputs/charts/es/01_cash_coverage.png)
 

@@ -236,11 +236,13 @@ WITH base AS (                                                    -- foto de 202
     FROM mart_aws_segments
     QUALIFY year = 2025
 ),
-aws_ttm AS (                                                      -- crecimiento de AWS, 12 meses a 3T 2026
-    SELECT MAX(value_musd) FILTER (WHERE period_end = DATE '2026-09-30')
-         / MAX(value_musd) FILTER (WHERE period_end = DATE '2025-09-30') - 1 AS aws_growth_ttm_q3_2026
+ttm AS (                                                          -- crecimiento a 12 meses a 3T 2026, AWS y total
+    SELECT MAX(value_musd) FILTER (WHERE scope = 'AWS'   AND period_end = DATE '2026-09-30')
+         / MAX(value_musd) FILTER (WHERE scope = 'AWS'   AND period_end = DATE '2025-09-30') - 1 AS aws_growth_ttm_q3_2026,
+           MAX(value_musd) FILTER (WHERE scope = 'TOTAL' AND period_end = DATE '2026-09-30')
+         / MAX(value_musd) FILTER (WHERE scope = 'TOTAL' AND period_end = DATE '2025-09-30') - 1 AS total_growth_ttm_q3_2026
     FROM ref_amzn_latest
-    WHERE scope = 'AWS' AND metric = 'net_sales' AND period_type = 'ttm'
+    WHERE metric = 'net_sales' AND period_type = 'ttm'
 ),
 wall AS (                                                         -- muro por ritmo y vida (Q13-C), en millones
     SELECT pace_case, life_case,
@@ -253,13 +255,13 @@ scoped AS (                                                       -- una fila po
     SELECT w.pace_case, w.life_case, 'Amazon total' AS scope,
            w.dep_increase_total AS dep_increase, b.total_ebitda_margin AS ebitda_margin,
            b.total_sales AS sales_2025, b.total_growth_actual AS growth_actual_2025,
-           CAST(NULL AS DOUBLE) AS growth_actual_ttm_q3_2026
-    FROM wall AS w CROSS JOIN base AS b
+           t.total_growth_ttm_q3_2026 AS growth_actual_ttm_q3_2026
+    FROM wall AS w CROSS JOIN base AS b CROSS JOIN ttm AS t
     UNION ALL
     SELECT w.pace_case, w.life_case, 'AWS attributed',
            w.dep_increase_aws, b.aws_ebitda_margin,
            b.aws_sales, b.aws_growth_actual, t.aws_growth_ttm_q3_2026
-    FROM wall AS w CROSS JOIN base AS b CROSS JOIN aws_ttm AS t
+    FROM wall AS w CROSS JOIN base AS b CROSS JOIN ttm AS t
 )
 SELECT
     pace_case,
@@ -331,7 +333,7 @@ q2 AS (                                                           -- el mismo da
     QUALIFY ROW_NUMBER() OVER (ORDER BY q_idx DESC) = 1
 )
 SELECT
-    'Amazon total, 12 meses a 3T 2026 (a mano)'                   AS scope,
+    'Amazon total, 12 months to Q3 2026 (hand-entered)'                   AS scope,
     v.ocf_ttm,
     v.capex_gross_ttm,
     v.capex_gross_ttm - v.proceeds_ttm                            AS capex_net_ttm,

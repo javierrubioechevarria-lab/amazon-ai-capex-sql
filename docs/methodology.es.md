@@ -158,9 +158,11 @@ Cada cifra lleva su ámbito, y los ámbitos nunca se mezclan:
 > ventas nuevas necesarias = subida de la amortización / margen EBITDA (2025)
 > crecimiento necesario al año = (1 + ventas nuevas necesarias / ventas 2025)^(1/2) − 1
 
+El crecimiento necesario se compara con el crecimiento real de los 12 meses a 3T 2026, la misma ventana para los dos ámbitos: AWS +32,4 %, Amazon en conjunto +15,4 % (metidos a mano desde la nota de resultados). AWS tiene de 8 a 14 puntos de margen; Amazon en conjunto va justo si invierte igual y se queda 2-3 puntos corto al ritmo actual.
+
 El supuesto fuerte es que las ventas nuevas dejan el mismo margen EBITDA medio: 52 % en AWS, 17 % en Amazon en conjunto. Si las ventas de IA dejan menos, hace falta más crecimiento.
 
-**Corte de datos.** El pipeline de la SEC llega hasta el 2T 2026. El 3T 2026 se publicó el 29 de octubre de 2026 y cambia la foto de la caja, así que está metido a mano en `ref_amzn_latest.csv`, con su enlace. Esas cifras solo se usan en los bloques E, G y H y en los gráficos, y van marcadas como metidas a mano.
+**Corte de datos.** El pipeline de la SEC llega hasta el 2T 2026. El 3T 2026 se publicó el 29 de octubre de 2026 y cambia la foto de la caja, así que está metido a mano en `ref_amzn_latest.csv`, con su enlace. Esas cifras (capex, caja, deuda y ventas de AWS y del total) solo se usan en los bloques E, G y H y en los gráficos, y van marcadas como metidas a mano.
 
 **+25 % y +50 %.** +25 % es aproximadamente el capex real de Amazon en los 12 meses a 3T 2026. Amazon dijo que el capex de 2027 sería «bastante más» sin dar cifra, así que +50 % es el extremo de un rango, no un caso central.
 

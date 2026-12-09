@@ -158,9 +158,11 @@ Each figure carries its scope, and scopes are never mixed:
 > new revenue needed = depreciation increase / EBITDA margin (2025)
 > growth needed per year = (1 + new revenue needed / revenue 2025)^(1/2) − 1
 
+The growth needed is compared with actual growth over the 12 months to Q3 2026, the same window for both scopes: AWS +32.4 %, Amazon as a whole +15.4 % (hand-entered from the earnings release). AWS has 8-14 points of headroom; Amazon as a whole is on the edge at a flat pace and 2-3 points short at the current pace.
+
 The strong assumption is that new revenue earns the same EBITDA margin as the average: 52 % for AWS, 17 % for Amazon as a whole. If AI revenue earns less, more growth is needed.
 
-**Data cut-off.** The SEC pipeline ends at Q2 2026. Q3 2026 was published on 29 October 2026 and changes the cash picture, so it is entered by hand in `ref_amzn_latest.csv`, with its link. These figures are used only in blocks E, G and H and in the charts, and are marked as hand-entered.
+**Data cut-off.** The SEC pipeline ends at Q2 2026. Q3 2026 was published on 29 October 2026 and changes the cash picture, so it is entered by hand in `ref_amzn_latest.csv`, with its link. These figures (capex, cash, debt, and AWS and total net sales) are used only in blocks E, G and H and in the charts, and are marked as hand-entered.
 
 **+25 % and +50 %.** +25 % is roughly Amazon's actual capex in the 12 months to Q3 2026. Amazon said 2027 capex would be "meaningfully more" without giving a figure, so +50 % is the top of a range, not a central case.
 

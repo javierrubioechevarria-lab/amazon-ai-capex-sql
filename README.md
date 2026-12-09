@@ -24,7 +24,7 @@ A consulting-style case built in SQL (DuckDB) on SEC filings:
 | 5 | Return per dollar has not improved yet | New AWS revenue per dollar invested the year before: 1.02 (2021) → 0.40 (2025) → 0.41 (12 months to Q3 2026) | 10-K segment note, Q13 |
 | 6 | Burry's figure needs almost all capex to be servers | 4-year vs 6-year lives cost the four companies 4–5 % of 3-year operating income with realistic server shares, and 12.6 % only if all capex were servers. Burry's figure, as reported in the press, is USD 176 bn and also includes Oracle | Q14 |
 | 7 | Little of 2027 spending is contractually locked in | Off-balance-sheet commitments falling due in 2027 total USD 19.6 bn, against USD 215 bn of capex over the last 12 months | 10-K 2025, Note 7 |
-| 8 | AWS can absorb the wall; Amazon as a whole, not yet | Depreciation rises by 49–51 % of operating income in two years at the current pace (+25 %). To absorb it AWS needs 18–24 % annual growth and grows 32 % (8–14 pts of headroom); Amazon total needs 15–21 % and grew 12.4 % in 2025 | Q13-C, Q13-E |
+| 8 | AWS can absorb the wall; Amazon as a whole falls slightly short | Depreciation rises by 49–51 % of operating income in two years at the current pace (+25 %). To absorb it AWS needs 18–24 % annual growth and grows 32 % (8–14 pts of headroom); Amazon as a whole grows 15.4 % over the same 12 months and needs 15–16 % at a flat pace and 17–18 % at the current pace (2–3 pts short) | Q13-C, Q13-E |
 
 ![Cash coverage: capex as a share of operating cash flow, 2019-2026](outputs/charts/en/01_cash_coverage.png)
 

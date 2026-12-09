@@ -66,11 +66,11 @@ T = {
         "c5_x": ["Parar", "-50 %", "-25 %", "Igual", "+25 %", "+50 %"],
         "c5_l": ["Supuesto común (1 + 6 años)", "Vida implícita de Amazon (8 años)"],
         "c5_cash": "caja liberada",
-        "c6_t": "AWS crece un {ttm} y necesita entre un {lo} y un {hi} para absorber el muro",
+        "c6_t": "AWS crece un {ttm} y necesita un {lo}-{hi}; Amazon crece un {ttm_t} y, al ritmo actual, necesita un {lo_t}-{hi_t}",
         "c6_s": "Crecimiento anual de ventas necesario en 2 años para que el muro no baje el beneficio (rango según vida útil), por ritmo de inversión.\n+25 % ≈ el capex real de los 12 meses a 3T 2026 (215.200 M$); +50 % = extremo del rango (2027, «bastante más», sin cifra).",
         "c6_need": "Necesario",
         "c6_act": "Real 2025",
-        "c6_ttm": "AWS, 12 meses a 3T 2026",
+        "c6_ttm": "12 meses a 3T 2026",
         "c6_rows": ["Amazon total", "AWS (atribuido)"],
         "c6_pace": {"flat": "igual", "up_25pct": "+25 %", "up_50pct": "+50 %"},
         "c7_t": "La cifra de Burry solo encaja si todo el capex fueran servidores",
@@ -110,11 +110,11 @@ T = {
         "c5_x": ["Stop", "-50%", "-25%", "Flat", "+25%", "+50%"],
         "c5_l": ["Common assumption (1 + 6 years)", "Amazon implied life (8 years)"],
         "c5_cash": "cash freed",
-        "c6_t": "AWS grows {ttm} and needs {lo} to {hi} to absorb the wall",
+        "c6_t": "AWS grows {ttm} and needs {lo}-{hi}; Amazon as a whole grows {ttm_t} and, at the current pace, needs {lo_t}-{hi_t}",
         "c6_s": "Annual revenue growth needed over 2 years so the wall does not cut operating income (range by useful life), by investment pace.\n+25% ≈ actual capex in the 12 months to Q3 2026 (USD 215.2bn); +50% = top of the range (2027, “meaningfully more”, no figure).",
         "c6_need": "Needed",
         "c6_act": "Actual 2025",
-        "c6_ttm": "AWS, 12 months to Q3 2026",
+        "c6_ttm": "12 months to Q3 2026",
         "c6_rows": ["Amazon total", "AWS (attributed)"],
         "c6_pace": {"flat": "flat", "up_25pct": "+25%", "up_50pct": "+50%"},
         "c7_t": "Burry's figure only fits if all capex were servers",
@@ -362,11 +362,17 @@ def c6_growth_needed(tb, t, out):
         print("skip c6: run run_all.py first"); return
     paces = [p for p in ["flat", "up_25pct", "up_50pct"] if "pace_case" in g and p in set(g.pace_case)] or [None]
     aws = g[g.scope == "AWS attributed"]
-    ttm = aws.growth_actual_ttm_q3_2026.dropna()
-    ttm = float(ttm.iloc[0]) if len(ttm) else None
+    def ttm_of(scope):                                # growth over the 12 months to Q3 2026 (hand-entered)
+        v = g[g.scope == scope].growth_actual_ttm_q3_2026.dropna()
+        return float(v.iloc[0]) if len(v) else None
+    ttm, ttm_t = ttm_of("AWS attributed"), ttm_of("Amazon total")
     rows = [(sc, p) for sc in ("Amazon total", "AWS attributed") for p in paces]
     lo_aws, hi_aws = aws.growth_needed_per_year.min(), aws.growth_needed_per_year.max()
-    ttl = t["c6_t"].format(ttm=pc(ttm, 0) if ttm else "?", lo=pc(lo_aws, 0), hi=pc(hi_aws, 0))
+    cur = g[(g.scope == "Amazon total") & (g.pace_case == "up_25pct")]    # current pace (+25 %)
+    ttl = t["c6_t"].format(ttm=pc(ttm, 0) if ttm else "?", lo=pc(lo_aws, 0).rstrip(" %"), hi=pc(hi_aws, 0),
+                           ttm_t=pc(ttm_t, 0) if ttm_t else "?",
+                           lo_t=pc(cur.growth_needed_per_year.min(), 0).rstrip(" %"),
+                           hi_t=pc(cur.growth_needed_per_year.max(), 0))
     fig, (ax,) = new_fig(ttl, t["c6_s"], height=5.6)
     labels = []
     n = len(rows)
@@ -388,12 +394,14 @@ def c6_growth_needed(tb, t, out):
         ax.vlines(act, min(ys) - 0.35, max(ys) + 0.35, color=col, linewidth=2, zorder=3)
         ax.text(act, min(ys) - 0.42, f"{lab}: {pc(act, 1)}", fontsize=9, color=TEXT, ha="center", va="top",
                 zorder=6, bbox=dict(facecolor="white", edgecolor="none", pad=1))
-    if ttm:
-        ax.vlines(ttm, min(ys_aws) - 0.35, max(ys_aws) + 0.35, color=ORANGE, linewidth=2)
-        ax.text(ttm, min(ys_aws) - 0.42, f"{t['c6_ttm']}: {pc(ttm, 1)}", fontsize=9, color=TEXT, ha="center", va="top")
+    for ys, v in ((ys_total, ttm_t), (ys_aws, ttm)):
+        if v:
+            ax.vlines(v, min(ys) - 0.35, max(ys) + 0.35, color=ORANGE, linewidth=2)
+            ax.text(v, max(ys) + 0.62, f"{t['c6_ttm']}: {pc(v, 1)}", fontsize=9, color=TEXT, ha="center",
+                    va="bottom", zorder=6, bbox=dict(facecolor="white", edgecolor="none", pad=1))
     ax.set_yticks([n - 1 - k for k in range(n)])
     ax.set_yticklabels(labels)
-    ax.set_ylim(-1.0, n - 0.1)
+    ax.set_ylim(-1.0, n + 0.15)
     xmax = max(g.growth_needed_per_year.max(), ttm or 0) + 0.08
     ax.set_xlim(0, xmax)
     pct_axis(ax.xaxis)

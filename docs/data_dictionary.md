@@ -155,7 +155,7 @@ Amounts are in **millions of USD**, except `mart_amzn_levers`, which comes from 
 **`mart_aws_incremental_return`** · one year: `aws_new_sales`, AWS additions 1 and 2 years earlier, `new_sales_per_capex_lag1`, `lag2`, `new_opinc_per_capex_lag1`.
 
 **`mart_amzn_growth_needed`** · one pace, life assumption and scope (`Amazon total`, `AWS attributed`) · millions
-- `dep_increase_musd`, `ebitda_margin` (2025), `new_sales_needed_musd`, `growth_needed_2y` (cumulative), `growth_needed_per_year`, `growth_actual_2025`, `growth_actual_ttm_q3_2026` (AWS only), `headroom_latest` (latest actual growth − growth needed).
+- `dep_increase_musd`, `ebitda_margin` (2025), `new_sales_needed_musd`, `growth_needed_2y` (cumulative), `growth_needed_per_year`, `growth_actual_2025`, `growth_actual_ttm_q3_2026` (hand-entered, both scopes), `headroom_latest` (latest actual growth − growth needed).
 
 **`mart_amzn_finance_leases`** · one year: AWS and retail additions, the part through finance leases and its share.
 
